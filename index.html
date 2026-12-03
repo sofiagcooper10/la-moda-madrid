@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La moda sale a la calle – Madrid Fashion Week 2026</title>
+<style>
+:root{--pink:#ff2e93;--yellow:#ffd60a;--blue:#2b59ff;--green:#00c389;--ink:#16121f;--paper:#fff8ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:var(--pink);color:#fff;padding:28px max(16px,5vw) 0;border-bottom:8px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.mast{font:900 clamp(2.4rem,8vw,5.4rem)/.95 'Arial Black',Impact,sans-serif;letter-spacing:-2px;text-transform:uppercase;margin:0}
+.mast span{color:var(--yellow)}
+.tag{font:700 .9rem Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;margin:10px 0 18px}
+.heroimg{width:100%;max-width:380px;border:5px solid var(--ink);box-shadow:8px 8px 0 var(--yellow);transform:rotate(2deg);margin:6px 8px 10px auto;display:block;background:var(--ink)}
+.hero figcaption{text-align:right;padding-bottom:12px}
+header a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav button{font:800 .85rem Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;border:0;padding:12px 16px;background:var(--ink);color:#fff;cursor:pointer;border-radius:10px 10px 0 0}
+nav button[aria-selected=true]{background:var(--yellow);color:var(--ink)}
+main{padding:36px max(16px,5vw);max-width:1000px;margin:auto}
+section{display:none}section.on{display:block}
+h2{font:900 clamp(1.8rem,5vw,3rem)/1 'Arial Black',sans-serif;text-transform:uppercase;margin:0 0 18px;display:inline-block;background:var(--yellow);padding:4px 12px;transform:rotate(-1.5deg)}
+.lead{font-size:1.25rem;border-left:8px solid var(--blue);padding-left:16px}
+.cards,.vs{display:grid;gap:16px;margin:24px 0}
+.cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.vs{grid-template-columns:1fr 1fr}
+@media(max-width:640px){.vs{grid-template-columns:1fr}}
+.card{padding:20px;border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink)}
+.card h3{font:900 1.1rem Arial,sans-serif;text-transform:uppercase;margin:0 0 6px}
+.c1{background:#ffd1e6}.c2{background:#cfe0ff}.c3{background:#c4f5e4}.c4{background:#fff1a8}
+.soon{font:italic 1rem Arial,sans-serif;color:var(--pink)}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:760px;font:.88rem/1.45 Arial,sans-serif;background:#fff}
+th{background:var(--ink);color:var(--yellow);text-transform:uppercase;letter-spacing:1px;padding:10px;text-align:left}
+td{padding:10px;border:2px solid var(--ink);vertical-align:top}
+td.t{font-weight:800;background:var(--yellow)}
+a{color:var(--blue)}
+figure{margin:0}
+figcaption{font:.8rem/1.4 Arial,sans-serif;padding:6px 2px}
+.single img{width:100%;display:block;border:3px solid var(--ink);border-radius:10px;box-shadow:5px 5px 0 var(--ink)}
+/* collage gallery */
+.collage{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;padding:8px 6px 20px;align-items:start}
+.col{display:flex;flex-direction:column;gap:22px}
+.tile{margin:0;background:#fff;border:3px solid var(--ink);padding:8px 8px 4px;box-shadow:6px 6px 0 var(--ink);--r:-1.2deg;transform:rotate(var(--r));transition:transform .35s ease,box-shadow .35s ease,opacity .7s ease}
+.tile:nth-child(even){--r:1.4deg;box-shadow:6px 6px 0 var(--pink)}
+.tile:nth-child(3n){--r:-.6deg;box-shadow:6px 6px 0 var(--green)}
+.tile:hover{transform:rotate(0) scale(1.03);z-index:3;position:relative}
+.tile img{width:100%;height:auto;display:block}
+.tile figcaption{font-size:.72rem}
+.js .tile{opacity:0;transform:translateY(40px) rotate(var(--r)) scale(.94)}
+.js .tile.in{opacity:1;transform:rotate(var(--r))}
+.js .tile.in:hover{transform:rotate(0) scale(1.03)}
+@media(prefers-reduced-motion:reduce){.js .tile{opacity:1;transform:rotate(var(--r));transition:none}}
+footer{text-align:center;font:.8rem Arial,sans-serif;padding:30px;background:var(--ink);color:#fff}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<header>
+  <div class="hero">
+    <div>
+      <p class="tag">Proyecto final · Sofia Cooper</p>
+      <h1 class="mast">La moda <span>sale</span><br>a la calle</h1>
+      <p class="tag">Madrid Fashion Week 2026 · Plaza de España</p>
+    </div>
+    <figure><img class="heroimg" src="img/vozpopuli.jpg" alt="Modelos desfilando en la Plaza de España">
+    <figcaption>“Plaza de España acoge la inauguración de la Madrid Fashion Week.” Foto: EP. Imagen: <a href="https://www.vozpopuli.com/para-ti/moda-y-belleza/plaza-de-espana-acoge-la-inauguracion-de-la-madrid-fashion-week-2026-y-se-transforma-en-una-espectacular-pasarela.html" target="_blank" rel="noopener">Vozpópuli</a></figcaption></figure>
+  </div>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<main>
+
+<section id="inicio">
+  <h2>Introducción</h2>
+  <p class="lead">En marzo de 2026, la Semana de la Moda de Madrid se abrió con un desfile en la Plaza de España.</p>
+  <div class="cards">
+    <div class="card c1"><h3>El tema</h3>Un desfile inaugural en un lugar histórico de Madrid.</div>
+    <div class="card c2"><h3>Las referencias</h3>Periódicos, notas oficiales y una revista académica.</div>
+    <div class="card c3"><h3>La comparación</h3>Madrid y Nueva York: ¿quién puede ver los desfiles?</div>
+    <div class="card c4"><h3>El podcast</h3><span class="soon">Próximamente</span><br>Revisiones en progreso. ¡Habrá una invitada especial!</div>
+  </div>
+</section>
+
+<section id="podcast">
+  <h2>Podcast</h2>
+  <p class="soon" style="font-size:1.4rem">Próximamente</p>
+  <p>Revisiones en progreso.</p>
+  <p>¡Habrá una invitada especial: Jendel Kenner (personaje ficticio)!</p>
+</section>
+
+<section id="tema">
+  <h2>El tema</h2>
+  <ul>
+    <li><b>El comienzo:</b> según el Ayuntamiento de Madrid, el desfile del 12 de marzo presentó diseños de 25 diseñadores con 40 modelos.</li>
+    <li><b>Contexto:</b> según el Ayuntamiento, antes los desfiles inaugurales se habían celebrado en lugares como la Puerta de Alcalá y la Plaza de Oriente.</li>
+    <li><b>Dato interesante:</b> el Ayuntamiento dará 650.000 euros en ayudas directas en 2026.</li>
+    <li><b>Lugar:</b> según Vozpópuli, la Plaza de España se eligió después de su renovación urbana.</li>
+  </ul>
+  <figure class="single"><img src="img/plaza.jpg" alt="Desfile inaugural en la plaza de España"><figcaption>“Desfile inaugural Semana de la Moda en plaza de España.” Imagen: <a href="https://diario.madrid.es/blog/notas-de-prensa/la-plaza-de-espana-se-convierte-en-el-epicentro-de-la-moda-de-autor-en-el-desfile-inaugural-de-una-nueva-edicion-de-la-semana-de-la-moda/" target="_blank" rel="noopener">Diario de Madrid</a></figcaption></figure>
+  <p class="soon">Próximamente: más contenido.</p>
+</section>
+
+<section id="fuentes">
+  <h2>Referencias</h2>
+  <p>Fuentes secundarias (formato MLA).</p>
+  <div class="wrap"><table>
+    <tr><th>Tema</th><th>Nombre de la fuente</th><th>Qué argumento presenta</th><th>URL</th><th>Referencia (MLA)</th></tr>
+<tr><td class="t">Fuente principal: el comienzo</td><td>Vozpópuli (Sandra Chuvieco)</td><td>El desfile inaugural se celebró en la Plaza de España después de su renovación urbana, con el Edificio España detrás de la pasarela. Según el artículo, la moda en Madrid ya no se queda detrás del escenario.</td><td><a href="https://www.vozpopuli.com/para-ti/moda-y-belleza/plaza-de-espana-acoge-la-inauguracion-de-la-madrid-fashion-week-2026-y-se-transforma-en-una-espectacular-pasarela.html" target="_blank" rel="noopener">enlace</a></td><td>Chuvieco, Sandra. “Plaza de España acoge la inauguración de la Madrid Fashion Week 2026 y se transforma en una espectacular pasarela.” <i>Vozpópuli</i>, 11 mar. 2026, www.vozpopuli.com/para-ti/moda-y-belleza/plaza-de-espana-acoge-la-inauguracion-de-la-madrid-fashion-week-2026-y-se-transforma-en-una-espectacular-pasarela.html.</td></tr>
+
+    <tr><td class="t">Contexto histórico / cultural</td><td>Diario de Madrid (Ayuntamiento de Madrid)</td><td>Antes los desfiles se celebraban en lugares como la Puerta de Alcalá y la Plaza de Oriente; ahora se celebran en la Plaza de España. El Ayuntamiento quiere unir el diseño con el patrimonio de la ciudad y fortalecer la marca de la ciudad de Madrid.</td><td><a href="https://diario.madrid.es/blog/notas-de-prensa/la-plaza-de-espana-se-convierte-en-el-epicentro-de-la-moda-de-autor-en-el-desfile-inaugural-de-una-nueva-edicion-de-la-semana-de-la-moda/" target="_blank" rel="noopener">enlace</a></td><td>Ayuntamiento de Madrid. “La plaza de España se convierte en el epicentro de la moda de autor en el desfile inaugural de una nueva edición de la Semana de la Moda.” <i>Diario de Madrid</i>, 12 mar. 2026, diario.madrid.es/blog/notas-de-prensa/la-plaza-de-espana-se-convierte-en-el-epicentro-de-la-moda-de-autor-en-el-desfile-inaugural-de-una-nueva-edicion-de-la-semana-de-la-moda/.</td></tr>
+<tr><td class="t">El comienzo</td><td>Time Out Madrid</td><td>Más de 70 diseñadores participan. El desfile inaugural es la “nueva pasarela” de la ciudad y usa un lugar famoso de Madrid.</td><td><a href="https://www.timeout.es/madrid/es/noticias/la-plaza-de-espana-se-convierte-en-la-gran-pasarela-de-uno-de-los-desfiles-mas-esperados-del-ano-030226" target="_blank" rel="noopener">enlace</a></td><td>Julià Ruiz, Llorenç. “La Plaza de España se convierte en la gran pasarela de uno de los desfiles más esperados del año.” <i>Time Out Madrid</i>, 2 mar. 2026, www.timeout.es/madrid/es/noticias/la-plaza-de-espana-se-convierte-en-la-gran-pasarela-de-uno-de-los-desfiles-mas-esperados-del-ano-030226.</td></tr>
+<tr><td class="t">A favor</td><td>FashionUnited España</td><td>La moda se presenta como una experiencia cultural unida al arte, la arquitectura y la gastronomía. Se promueve la “moda lenta” y los desfiles en lugares icónicos.</td><td><a href="https://fashionunited.es/noticias/moda/arranca-la-semana-de-la-moda-de-madrid/2026031248658" target="_blank" rel="noopener">enlace</a></td><td>Martínez, Jaime. “Arranca la Semana de la Moda de Madrid.” <i>FashionUnited</i>, 12 mar. 2026, fashionunited.es/noticias/moda/arranca-la-semana-de-la-moda-de-madrid/2026031248658.</td></tr>
+<tr><td class="t">En contra</td><td><i>Arte y Ciudad. Revista de Investigación</i></td><td>Cuando las grandes marcas usan las calles y las plazas, surge un debate sobre la privatización del espacio público y una tensión entre accesibilidad y exclusividad.</td><td><a href="https://doi.org/10.22530/ayc.2025.28.772" target="_blank" rel="noopener">enlace</a></td><td>Muñoz Martín, M. “Fashion of the Street: When the Public Space Becomes Private.” <i>Arte y Ciudad. Revista de Investigación</i>, vol. 14, no. 28, 2025, pp. 51-64, doi.org/10.22530/ayc.2025.28.772.</td></tr>
+<tr><td class="t">Dato interesante</td><td>IFEMA Madrid (MBFW)</td><td>La edición de septiembre de 2026 lleva 27 desfiles a ocho lugares famosos de la ciudad. Cada diseñador elige un lugar que va con su marca, y la capacidad es limitada.</td><td><a href="https://www.ifema.es/mbfw-madrid/noticias/espacios-iconicos-madrid" target="_blank" rel="noopener">enlace</a></td><td>IFEMA Madrid. “Mercedes-Benz Fashion Week Madrid llega a 8 espacios icónicos.” <i>Mercedes-Benz Fashion Week Madrid</i>, 10 ago. 2026, www.ifema.es/mbfw-madrid/noticias/espacios-iconicos-madrid.</td></tr>
+<tr><td class="t">Comparación cultural: acceso</td><td>Diario de Cuyo (Argentina)</td><td>Según el artículo, los shows de la industria de la Semana de la Moda de Nueva York son “solo por invitación”, pero hay “muchos desfiles de moda en Nueva York abiertos al público”.</td><td><a href="https://www.diariodecuyo.com.ar/revistaoh/new-york-fashion-week-2026-las-mejores-imagenes-de-una-meca-mundial-de-la-moda-1772454.html" target="_blank" rel="noopener">enlace</a></td><td>Montes, María Inés. “New York Fashion Week 2026, las mejores imágenes de una meca mundial de la moda.” <i>Diario de Cuyo</i>, 17 sept. 2025, www.diariodecuyo.com.ar/revistaoh/new-york-fashion-week-2026-las-mejores-imagenes-de-una-meca-mundial-de-la-moda-1772454.html.</td></tr>
+<tr><td class="t">Comparación cultural: primera fila</td><td>Marie Claire España</td><td>Explica que la primera fila es la zona más deseada porque refleja el estatus, y que allí suelen sentarse las estrellas del pop que son imagen de la marca. Habla de las semanas de la moda en general, no solo de Nueva York.</td><td><a href="https://www.marie-claire.es/moda/pasarelas/articulo/el-protocolo-de-la-pasarela-no-metas-la-pata-en-una-fashion-week-141473762549" target="_blank" rel="noopener">enlace</a></td><td>Fernández, Marina. “El protocolo de la pasarela: no metas la pata en una Fashion Week.” <i>Marie Claire España</i>, 24 ene. 2023, www.marie-claire.es/moda/pasarelas/articulo/el-protocolo-de-la-pasarela-no-metas-la-pata-en-una-fashion-week-141473762549.</td></tr>
+
+  </table></div>
+</section>
+
+<section id="comparacion">
+  <h2>Comparación cultural</h2>
+  <p>Madrid y Nueva York: ¿quién puede ver los desfiles?</p>
+  <div class="vs">
+    <div class="card c2"><h3>Madrid</h3>El desfile inaugural se celebró en la Plaza de España, y el programa incluye días de puertas abiertas y charlas para el público general, además de desfiles urbanos “OFF”. <i>(Diario de Madrid)</i></div>
+    <div class="card c1"><h3>Nueva York</h3>Según Diario de Cuyo, los shows de la industria son “solo por invitación”, pero hay “muchos desfiles de moda en Nueva York abiertos al público”.</div>
+    <div class="card c3" style="grid-column:1/-1"><h3>La primera fila (en general)</h3>Según Marie Claire España, la primera fila es la zona más deseada y allí suelen sentarse las estrellas del pop que son imagen de la marca. El artículo habla de las semanas de la moda en general, no solo de Nueva York.</div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Galería</h2>
+  <div class="collage"><div class="col"><figure class="tile"><img src="img/poster.jpg" alt="Cartel rojo de OMODA Madrid es Moda, del 12 al 17 de marzo de 2026: El futuro empieza aquí"><figcaption>Cartel de OMODA Madrid es Moda, 12–17 de marzo de 2026. Imagen: <a href="https://fashionunited.es/noticias/moda/arranca-la-semana-de-la-moda-de-madrid/2026031248658" target="_blank" rel="noopener">FashionUnited</a></figcaption></figure><figure class="tile"><img src="img/plaza.jpg" alt="Desfile inaugural en la plaza de España"><figcaption>“Desfile inaugural Semana de la Moda en plaza de España.” Imagen: <a href="https://diario.madrid.es/blog/notas-de-prensa/la-plaza-de-espana-se-convierte-en-el-epicentro-de-la-moda-de-autor-en-el-desfile-inaugural-de-una-nueva-edicion-de-la-semana-de-la-moda/" target="_blank" rel="noopener">Diario de Madrid</a></figcaption></figure></div><div class="col"><figure class="tile"><img src="img/vozpopuli.jpg" alt="Modelos desfilando en la Plaza de España"><figcaption>“Plaza de España acoge la inauguración de la Madrid Fashion Week.” Foto: EP. Imagen: <a href="https://www.vozpopuli.com/para-ti/moda-y-belleza/plaza-de-espana-acoge-la-inauguracion-de-la-madrid-fashion-week-2026-y-se-transforma-en-una-espectacular-pasarela.html" target="_blank" rel="noopener">Vozpópuli</a></figcaption></figure><figure class="tile"><img src="img/collage.jpg" alt="Collage de fotos del evento OMODA Madrid es Moda"><figcaption>Fotos del evento (fondo: OMODA Madrid es Moda). Imagen: <a href="https://diario.madrid.es/blog/notas-de-prensa/la-plaza-de-espana-se-convierte-en-el-epicentro-de-la-moda-de-autor-en-el-desfile-inaugural-de-una-nueva-edicion-de-la-semana-de-la-moda/" target="_blank" rel="noopener">Diario de Madrid</a></figcaption></figure><figure class="tile"><img src="img/puerta.jpg" alt="Dos modelos en un desfile de la Semana de la Moda Madrid"><figcaption>“Desfile Semana de la Moda Madrid.” Imagen: <a href="https://www.timeout.es/madrid/es/noticias/la-plaza-de-espana-se-convierte-en-la-gran-pasarela-de-uno-de-los-desfiles-mas-esperados-del-ano-030226" target="_blank" rel="noopener">Time Out Madrid</a></figcaption></figure><figure class="tile"><img src="img/hola1.jpg" alt="Modelo con abrigo de pelo y público en primera fila en un desfile de Johanna Ortiz"><figcaption>Desfile de Johanna Ortiz, Mercedes-Benz Fashion Week Madrid. © Getty Images. Imagen: <a href="https://www.hola.com/moda/20260317889897/johanna-ortiz-otono-invierno-2026-2027-desfile-fashion-week-madrid/" target="_blank" rel="noopener">¡HOLA!</a></figcaption></figure></div><div class="col"><figure class="tile"><img src="img/mbfw.jpg" alt="Desfile de Menchen Tomas en MBFW Madrid"><figcaption>Desfile de Menchen Tomas, #MBFWMadrid. Imagen: <a href="https://www.timeout.es/madrid/es/noticias/la-plaza-de-espana-se-convierte-en-la-gran-pasarela-de-uno-de-los-desfiles-mas-esperados-del-ano-030226" target="_blank" rel="noopener">Time Out Madrid</a></figcaption></figure><figure class="tile"><img src="img/hola2.jpg" alt="Modelo con chaqueta negra bordada en la pasarela, con público a ambos lados"><figcaption>Desfile de Johanna Ortiz, Mercedes-Benz Fashion Week Madrid. © Europa Press. Imagen: <a href="https://www.hola.com/actualidad/20260317890106/isabel-preysler-amparo-corsini-fotos-asistentes-desfile-johanna-ortiz/" target="_blank" rel="noopener">¡HOLA!</a></figcaption></figure><figure class="tile"><img src="img/ifema.jpg" alt="Modelos desfilando en una galería blanca con público a ambos lados"><figcaption>Mercedes-Benz Fashion Week Madrid, marzo de 2026. Imagen: <a href="https://www.ifema.es/mbfw-madrid/noticias/cierre-marzo" target="_blank" rel="noopener">IFEMA MBFW Madrid</a></figcaption></figure></div></div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre mí</h2>
+  <p class="lead">¡Hola! Me llamo Sofia Cooper y estudio finanzas en la Universidad de Virginia.</p>
+  <p>Me encanta la moda y, cuando sea mayor, trabajaré en las finanzas del comercio de lujo. Este sitio es mi proyecto final de español sobre la Semana de la Moda de Madrid.</p>
+  <p><b>¡Espero que disfrutes de mi sitio!</b></p>
+</section>
+
+</main>
+<footer>© 2026 Sofia Cooper · University of Virginia</footer>
+<script>
+const names={inicio:'Introducción',podcast:'Podcast',tema:'El tema',fuentes:'Referencias',comparacion:'Comparación cultural',galeria:'Galería',sobre:'Sobre mí'};
+const nav=document.getElementById('tabs');
+function reveal(){
+  const tiles=document.querySelectorAll('.tile');
+  if(!('IntersectionObserver' in window)){tiles.forEach(t=>t.classList.add('in'));return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -5% 0px'});
+  tiles.forEach(t=>io.observe(t));
+  setTimeout(()=>tiles.forEach(t=>t.classList.add('in')),4000);
+}
+function show(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+  nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));
+  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+  if(id==='galeria')reveal();
+}
+Object.entries(names).forEach(([id,n])=>{const b=document.createElement('button');b.textContent=n;b.dataset.id=id;b.setAttribute('role','tab');b.onclick=()=>{show(id);scrollTo(0,0)};nav.appendChild(b)});
+show(names[location.hash.slice(1)]?location.hash.slice(1):'inicio');
+</script>
+</body>
+</html>
