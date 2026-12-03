@@ -1,6 +1,6 @@
 # La moda sale a la calle
 
-Proyecto final de SPAN 2020 (Sofia Cooper, University of Virginia): un sitio web sobre la apertura de la Madrid Fashion Week 2026 en la Plaza de España.
+Proyecto final de SPAN 2020 cual es un sitio web sobre la apertura de la Madrid Fashion Week 2026 en la Plaza de España.
 
 ## Cómo está hecho
 - `index.html`: todo el código del sitio (HTML, CSS y JavaScript en un solo archivo).
